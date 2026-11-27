@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <AssemblyName>YubiDuel.Server</AssemblyName>
+    <OutputPath>bin/</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="Mono.Data.Sqlite" />
+    <Reference Include="Fleck">
+      <HintPath>packages/Fleck.1.2.0/lib/net45/Fleck.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Compile Include="Program.cs" />
+    <Compile Include="Match.cs" />
+    <Compile Include="Message.cs" />
+    <Compile Include="AccountStore.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)/Microsoft.CSharp.targets" />
+</Project>
